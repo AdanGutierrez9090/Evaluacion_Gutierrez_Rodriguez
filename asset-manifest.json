@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Evaluacion_Gutierrez_Rodriguez/static/css/main.12115333.css",
+    "main.js": "/Evaluacion_Gutierrez_Rodriguez/static/js/main.b0c1dfc8.js",
+    "index.html": "/Evaluacion_Gutierrez_Rodriguez/index.html",
+    "main.12115333.css.map": "/Evaluacion_Gutierrez_Rodriguez/static/css/main.12115333.css.map",
+    "main.b0c1dfc8.js.map": "/Evaluacion_Gutierrez_Rodriguez/static/js/main.b0c1dfc8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12115333.css",
+    "static/js/main.b0c1dfc8.js"
+  ]
+}
